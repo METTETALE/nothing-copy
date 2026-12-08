@@ -16,6 +16,7 @@ body.dark {
     --secondary-color-opacity: rgba(255, 255, 255, 0.4);
     --accent-color: rgb(206, 204, 204);
     --logo-href: url('./resources/svg/white-logo.svg');
+    --focus-outline-color: #0066cc;
 }
 
 body.white {
@@ -25,6 +26,7 @@ body.white {
     --secondary-color-opacity: rgba(0, 0, 0, 0.4);
     --accent-color: grey;
     --logo-href: url('./resources/svg/black-logo.svg');
+    --focus-outline-color: #0066cc;
 }
 
 
@@ -47,8 +49,11 @@ body {
     z-index: 20;
 }
 
-:focus-visible {
-    outline: 2px solid var(--secondary-color);
+:focus-visible,
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--focus-outline-color);
+    outline-offset: 3px;
 }
 
 header {
@@ -119,7 +124,7 @@ article.product {
     cursor: pointer;
 }
 
-article>img {
+article>a>img {
     display: block;
     width: 100%;
     max-width: 240px;
