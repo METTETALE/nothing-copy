@@ -1,3 +1,5 @@
+import './indexHero.css';
+
 function IndexHero() {
     return (
         <>

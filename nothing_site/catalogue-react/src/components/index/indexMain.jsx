@@ -1,4 +1,5 @@
 import CategorieArticle from '../categorieArticle.jsx';
+import './indexMain.css';
 
 function IndexMain() {
     return (

@@ -1,4 +1,5 @@
 import ColorBtn from './colorBtn';
+import './header.css';
 
 function Header() {
     return (

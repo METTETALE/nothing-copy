@@ -1,0 +1,35 @@
+.bg-image,
+.bg-image1 {
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.bg-image1 {
+  background-image: url(https://cdn.sanity.io/images/gtd4w1cq/production/5aa0cea03d493da0ac84c160d0f52edda5a99075-4096x2305.webp);
+}
+
+.screen.bg-image1 {
+  background-position: center;
+}
+
+@media (max-width: 720px) {
+  .screen.bg-image1 {
+    min-height: 78svh;
+    background-position: 58% center;
+  }
+
+  .screen.bg-image1>article {
+    min-height: 55svh;
+    padding: 1.25rem;
+    background: linear-gradient(transparent, var(--secondary-color-opacity));
+  }
+
+  .screen.bg-image1 h1 {
+    font-size: clamp(2rem, 9vw, 3rem);
+    line-height: 1.05;
+  }
+
+  .screen.bg-image1 h1 br {
+    display: none;
+  }
+}

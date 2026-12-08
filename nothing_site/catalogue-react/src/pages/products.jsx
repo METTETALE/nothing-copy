@@ -1,5 +1,6 @@
 import ProductsHero from "../components/products/productsHero";
 import ProductCard from "../components/products/productCard";
+import './products.css';
 
 const products = [
     {

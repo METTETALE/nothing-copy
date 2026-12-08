@@ -1,3 +1,5 @@
+import './categorieArticle.css';
+
 function CategorieArticle({ imgSrc, category }) {
     return (
         <article className="product flex flex-col">

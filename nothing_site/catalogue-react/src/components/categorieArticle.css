@@ -1,0 +1,26 @@
+article.product {
+  cursor: pointer;
+}
+
+article>a>img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.product {
+  align-items: center;
+}
+
+.product button {
+  margin-top: 0.75rem;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  article>img {
+    max-width: none;
+  }
+}
