@@ -1,30 +1,17 @@
-<!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <script defer src="dark-toggler.js"></script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css" />
-    <title>Earbuds | Nothing | FR</title>
-    <link rel="icon" href="./resources/ico/favicon.ico" />
-</head>
-
-<body class="white">
     <button class="primary" id="dark-mode-toggle">Dark Mode</button>
     <header class="bg-primary mx-auto">
         <img src="" alt="Nothing Logo" class="header-logo" id="logo" />
         <nav class="flex items-center justify-end gap-1">
-            <a>
+            <a href="./products.php?category=audio">
                 AUDIO
             </a>
-            <a>
+            <a href="./products.php?category=phones">
                 SMARTPHONES
             </a>
-            <a>
+            <a href="./products.php?category=montres">
                 MONTRES
             </a>
-            <a>
+            <a href="./products.php?category=cmf">
                 CMF
             </a>
             <a>
@@ -171,15 +158,3 @@
             </a>
         </nav>
     </header>
-    <section id="hero" class="h-half-screen flex justify-center items-center text-primary">
-        <h1 class="uppercase font-ndot-bold text-secondary">écouteurs</h1>
-    </section>
-    <main>
-        <section class="bg-primary flex flex-col justify-center items-center pl-2" id="categories">
-            <article>tt</article>
-        </section>
-    </main>
-</body>
-
-
-</html>

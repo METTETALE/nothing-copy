@@ -2,8 +2,7 @@
 const darkModeToggle = document.getElementById('dark-mode-toggle');
 
 darkModeToggle.addEventListener('click', () => {
-    document.body.classList.toggle('dark');
-    document.body.classList.toggle('white');
+    document.documentElement.classList.toggle('dark');
 
     darkModeToggle.textContent = darkModeToggle.textContent === 'Dark Mode'
         ? 'Light Mode'
