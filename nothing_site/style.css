@@ -78,6 +78,10 @@ header>div.grid {
 }
 
 nav {
+    all: unset;
+}
+
+nav>a {
     font-size: small;
     font-family: Geist Mono Variable, monospace;
     text-transform: uppercase;
@@ -284,6 +288,10 @@ article>img {
 
 .gap-1 {
     gap: 1rem;
+}
+
+.gap-6 {
+    gap: 6rem;
 }
 
 .justify-end {
