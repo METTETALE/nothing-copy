@@ -1,15 +1,16 @@
 import './categorieArticle.css';
+import { NavLink } from "react-router";
 
 function CategorieArticle({ imgSrc, category }) {
     return (
         <article className="product flex flex-col">
-            <a href={`/products/${category}`}>
+            <NavLink to={`/products/${category}`}>
                 <img src={imgSrc} alt={category} />
                 <p>
                     <span className=" uppercase font-ntype82 text-grey underline">{category}</span>
                     <span className="font-ndot-bold text-grey">&rarr;</span>
                 </p>
-            </a>
+            </NavLink>
         </article>
     )
 }

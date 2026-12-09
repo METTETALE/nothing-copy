@@ -1,5 +1,6 @@
 import ColorBtn from './colorBtn';
 import './header.css';
+import { NavLink } from "react-router";
 
 function Header() {
     return (
@@ -8,22 +9,22 @@ function Header() {
             <header className="bg-primary mx-auto">
                 <img alt="Nothing Logo" className="header-logo" id="logo" />
                 <nav className="flex items-center justify-end gap-1">
-                    <a href="/products/audio">
+                    <NavLink to="/products/audio">
                         AUDIO
-                    </a>
-                    <a href="/products/téléphones">
+                    </NavLink>
+                    <NavLink to="/products/téléphones">
                         SMARTPHONES
-                    </a>
-                    <a href="/products/montres">
+                    </NavLink>
+                    <NavLink to="/products/montres">
                         MONTRES
-                    </a>
-                    <a href="/products/cmf">
+                    </NavLink>
+                    <NavLink to="/products/cmf">
                         CMF
-                    </a>
-                    <a>
+                    </NavLink>
+                    <NavLink >
                         COMMUNITY
-                    </a>
-                    <a>
+                    </NavLink>
+                    <NavLink >
                         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"
                             className="xl:size-3.5 min-[1400px]:size-4">
                             <path
@@ -102,8 +103,8 @@ function Header() {
                                 d="M16 13C16 13.5523 15.5523 14 15 14C14.4477 14 14 13.5523 14 13C14 12.4477 14.4477 12 15 12C15.5523 12 16 12.4477 16 13Z"
                                 fill="currentColor"></path>
                         </svg>
-                    </a>
-                    <a>
+                    </NavLink>
+                    <NavLink>
                         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"
                             className="xl:size-3.5 min-[1400px]:size-4">
                             <path
@@ -161,7 +162,7 @@ function Header() {
                                 d="M2 13C2 12.4477 1.55228 12 1 12C0.447715 12 0 12.4477 0 13C0 13.5523 0.447715 14 1 14C1.55228 14 2 13.5523 2 13Z"
                                 fill="currentColor"></path>
                         </svg>
-                    </a>
+                    </NavLink>
                 </nav>
             </header>
         </>
