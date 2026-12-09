@@ -1,5 +1,6 @@
-import './categorieArticle.css';
 import { NavLink } from "react-router";
+
+import './categorieArticle.css';
 
 function CategorieArticle({ imgSrc, category }) {
     return (

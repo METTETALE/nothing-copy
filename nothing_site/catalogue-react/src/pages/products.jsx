@@ -1,9 +1,11 @@
+import { useParams } from "react-router";
+
 import ProductsHero from "../components/products/productsHero";
 import ProductCard from "../components/products/productCard";
 import Total from "../components/products/total";
-import './products.css';
 import useApi from "../composables/useApi";
-import { useParams } from "react-router";
+
+import './products.css';
 
 function Products() {
 

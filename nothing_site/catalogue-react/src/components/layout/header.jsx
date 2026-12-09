@@ -1,6 +1,8 @@
-import ColorBtn from './colorBtn';
-import './header.css';
 import { NavLink } from "react-router";
+
+import ColorBtn from './colorBtn';
+
+import './header.css';
 
 function Header() {
     return (

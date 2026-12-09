@@ -1,5 +1,6 @@
-import './colorBtn.css';
 import { useState } from 'react';
+
+import './colorBtn.css';
 
 function ColorBtn() {
     const [darkModeState, setDarkMode] = useState(localStorage.getItem('darkMode') === 'true');
