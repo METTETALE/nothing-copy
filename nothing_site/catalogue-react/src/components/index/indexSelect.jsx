@@ -19,7 +19,7 @@ function IndexSelect() {
         <section>
             <select value={selectedValue} onChange={(e) => setSelectedValue(Number(e.target.value))}>
                 {selectValues.map((option) => (
-                    <option key={option.value} value={option.value} selected={option.default}>
+                    <option key={option.value} value={option.value}>
                         {option.label}
                     </option>
                 ))}

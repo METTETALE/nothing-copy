@@ -6,9 +6,7 @@ import icon from "../../resources/ico/favicon.ico"
 
 createRoot(document.getElementById('root')).render(
     <StrictMode>
-        <head>
-            <link rel="icon" href={icon} />
-        </head>
+        <link rel="icon" href={icon} />
         <BrowserRouter>
             <Main />
         </BrowserRouter>

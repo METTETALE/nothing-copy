@@ -3,35 +3,28 @@ import ProductCard from "../components/products/productCard";
 import Total from "../components/products/total";
 import './products.css';
 import useApi from "../composables/useApi";
+import { useParams } from "react-router";
 
 function Products() {
-    const { data: products, loading, error } = useApi('http://localhost:3001/products');
 
-    const category = decodeURIComponent(window.location.pathname.split('/')[2] ?? '');
+    const { category = '' } = useParams();
 
-    let currentCategoryProducts = [];
-    if (category === "audio") {
-        currentCategoryProducts = products.filter(product => ["écouteurs", "casque"].includes(product.category));
-    } else {
-        currentCategoryProducts = products.filter(product => product.category === category);
-    }
+    let { data: products, loading, error } = useApi(`http://localhost:3001/products?category=${category}`);
 
     if (loading) return <p>Loading...</p>;
     if (error) return <p>Error: {error}</p>;
 
     return (
         <>
-            <head>
-                <title>{`${category.toUpperCase()} | Nothing | FR`}</title>
-            </head>
+            <title>{`${category.toUpperCase()} | Nothing | FR`}</title>
             <ProductsHero category={category} />
             <main>
                 <section className="bg-primary grid grid-cols-3 gap-1 justify-center items-center w-screen" id="products">
-                    {currentCategoryProducts.map(product => (
+                    {products.map(product => (
                         <ProductCard key={product.name} product={product} />
                     ))}
                 </section>
-                <Total products={currentCategoryProducts} />
+                <Total products={products} />
             </main>
         </>
     );
