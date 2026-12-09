@@ -2,19 +2,23 @@ import ProductsHero from "../components/products/productsHero";
 import ProductCard from "../components/products/productCard";
 import Total from "../components/products/total";
 import './products.css';
-
-const products = await fetch('http://localhost:3001/products').then(res => res.json());
-
-const category = decodeURIComponent(window.location.pathname.split('/')[2] ?? '');
-
-let currentCategoryProducts = [];
-if (category === "audio") {
-    currentCategoryProducts = products.filter(product => ["écouteurs", "casque"].includes(product.category));
-} else {
-    currentCategoryProducts = products.filter(product => product.category === category);
-}
+import useApi from "../composables/useApi";
 
 function Products() {
+    const { data: products, loading, error } = useApi('http://localhost:3001/products');
+
+    const category = decodeURIComponent(window.location.pathname.split('/')[2] ?? '');
+
+    let currentCategoryProducts = [];
+    if (category === "audio") {
+        currentCategoryProducts = products.filter(product => ["écouteurs", "casque"].includes(product.category));
+    } else {
+        currentCategoryProducts = products.filter(product => product.category === category);
+    }
+
+    if (loading) return <p>Loading...</p>;
+    if (error) return <p>Error: {error}</p>;
+
     return (
         <>
             <head>
