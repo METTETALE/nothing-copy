@@ -11,7 +11,7 @@ function Header() {
                     <a href="/products/audio">
                         AUDIO
                     </a>
-                    <a href="/products/phones">
+                    <a href="/products/téléphones">
                         SMARTPHONES
                     </a>
                     <a href="/products/montres">

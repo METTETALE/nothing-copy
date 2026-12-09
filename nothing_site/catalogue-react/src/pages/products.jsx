@@ -41,6 +41,9 @@ if (category === "audio") {
 function Products() {
     return (
         <>
+            <head>
+                <title>{`${category.toUpperCase()} | Nothing | FR`}</title>
+            </head>
             <ProductsHero category={category} />
             <main>
                 <section className="bg-primary grid grid-cols-3 gap-1 justify-center items-center w-screen" id="products">
