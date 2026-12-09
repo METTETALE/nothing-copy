@@ -20,7 +20,7 @@ function Products() {
 
     return (
         <>
-            <title>{`${category.toUpperCase()} | Nothing | FR`}</title>
+            <title>{`${category.toUpperCase()} | ${document.title}`}</title>
             <ProductsHero category={category} />
             <main>
                 <section className="bg-primary grid grid-cols-3 gap-1 justify-center items-center w-screen" id="products">
