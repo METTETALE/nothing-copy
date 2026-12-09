@@ -1,3 +1,11 @@
+:root {
+  --hero-bg-url: url(https://cdn.sanity.io/images/gtd4w1cq/production/5aa0cea03d493da0ac84c160d0f52edda5a99075-4096x2305.webp);
+}
+
+:root.dark {
+  --hero-bg-url: url(https://cdn.sanity.io/images/gtd4w1cq/production/5aa0cea03d493da0ac84c160d0f52edda5a99075-4096x2305.webp?flip=h);
+}
+
 .bg-image,
 .bg-image1 {
   background-size: cover;
@@ -5,7 +13,8 @@
 }
 
 .bg-image1 {
-  background-image: url(https://cdn.sanity.io/images/gtd4w1cq/production/5aa0cea03d493da0ac84c160d0f52edda5a99075-4096x2305.webp);
+  background-image: var(--hero-bg-url);
+  transition: background-image 0.4s ease-in-out;
 }
 
 .screen.bg-image1 {

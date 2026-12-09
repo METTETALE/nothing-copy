@@ -1,23 +1,28 @@
 import './colorBtn.css';
-
-if (localStorage.getItem('darkMode') === 'true') {
-    document.documentElement.classList.add('dark');
-}
-
-function toggleDarkMode() {
-    document.documentElement.classList.toggle('dark');
-    localStorage.setItem('darkMode', document.documentElement.classList.contains('dark'));
-
-    const darkModeToggle = document.getElementById('dark-mode-toggle');
-    darkModeToggle.textContent = darkModeToggle.textContent === 'Dark Mode'
-        ? 'Light Mode'
-        : 'Dark Mode';
-}
+import { useState } from 'react';
 
 function ColorBtn() {
+    const [darkModeState, setDarkMode] = useState(localStorage.getItem('darkMode') === 'true');
+
+    if (darkModeState) {
+        document.documentElement.classList.add('dark');
+    } else {
+        document.documentElement.classList.remove('dark');
+    }
+
+    function toggleDarkMode() {
+        setDarkMode(!darkModeState);
+        localStorage.setItem('darkMode', !darkModeState);
+
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+        darkModeToggle.textContent = darkModeToggle.textContent === 'Dark Mode'
+            ? 'Light Mode'
+            : 'Dark Mode';
+    }
+
     return (
         <button className="primary" id="dark-mode-toggle" onClick={toggleDarkMode}>
-            {localStorage.getItem('darkMode') === 'true' ? 'Light Mode' : 'Dark Mode'}
+            {darkModeState ? 'Light Mode' : 'Dark Mode'}
         </button>
     )
 }

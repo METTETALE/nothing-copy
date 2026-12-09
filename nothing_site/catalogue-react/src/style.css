@@ -9,15 +9,46 @@ html {
   overflow-x: hidden;
 }
 
-:root.dark {
-  --primary-color: #000;
-  --primary-color-opacity: rgba(0, 0, 0, 0.4);
-  --secondary-color: #fff;
-  --secondary-color-opacity: rgba(255, 255, 255, 0.4);
-  --accent-color: rgb(206, 204, 204);
-  --accent-color-opacity: rgba(206, 204, 204, 0.2);
-  --logo-href: url('../../resources/svg/white-logo.svg');
-  --focus-outline-color: #0066cc;
+@property --primary-color {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #fff;
+}
+
+@property --primary-color-opacity {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgba(255, 255, 255, 0.4);
+}
+
+@property --secondary-color {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #000;
+}
+
+@property --secondary-color-opacity {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgba(0, 0, 0, 0.4);
+}
+
+@property --accent-color {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: grey;
+}
+
+@property --accent-color-opacity {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgba(128, 128, 128, 0.2);
+}
+
+@property --focus-outline-color {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #0066cc;
 }
 
 :root {
@@ -29,8 +60,27 @@ html {
   --accent-color-opacity: rgba(128, 128, 128, 0.2);
   --logo-href: url('../../resources/svg/black-logo.svg');
   --focus-outline-color: #0066cc;
+  --transition-duration: 1s;
+
+  transition: --primary-color var(--transition-duration) ease-in-out,
+    --primary-color-opacity var(--transition-duration) ease-in-out,
+    --secondary-color var(--transition-duration) ease-in-out,
+    --secondary-color-opacity var(--transition-duration) ease-in-out,
+    --accent-color var(--transition-duration) ease-in-out,
+    --accent-color-opacity var(--transition-duration) ease-in-out,
+    --focus-outline-color var(--transition-duration) ease-in-out;
 }
 
+:root.dark {
+  --primary-color: #000;
+  --primary-color-opacity: rgba(0, 0, 0, 0.4);
+  --secondary-color: #fff;
+  --secondary-color-opacity: rgba(255, 255, 255, 0.4);
+  --accent-color: rgb(206, 204, 204);
+  --accent-color-opacity: rgba(206, 204, 204, 0.2);
+  --logo-href: url('../../resources/svg/white-logo.svg');
+  --focus-outline-color: #0066cc;
+}
 
 body {
   padding: 0;
@@ -276,12 +326,6 @@ button.secondary {
 
 .underline {
   text-decoration: underline;
-}
-
-.bg-article1 {
-  background-image: url("https://cdn.sanity.io/images/gtd4w1cq/production/5d9c0c7b4fb57a0b36ea19fea809acdc7d4e7c0b-1000x1000.webp");
-  background-size: cover;
-  background-repeat: no-repeat;
 }
 
 .flex-col {
