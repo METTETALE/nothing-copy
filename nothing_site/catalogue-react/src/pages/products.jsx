@@ -11,6 +11,8 @@ function Products() {
 
     let { data: products, loading, error } = useApi(`http://localhost:3001/products?category=${category}`);
 
+    if (!category) return <p>No category specified</p>;
+    if (products.length === 0) return <p>No products found for this category</p>;
     if (loading) return <p>Loading...</p>;
     if (error) return <p>Error: {error}</p>;
 
