@@ -85,6 +85,16 @@ select {
 
 a {
     color: #245d64;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #245d64;
+    border-radius: 4px;
+    margin-right: 0.5rem;
+    background-color: white;
+}
+
+header>a {
+    all: unset;
+    cursor: pointer;
 }
 
 .text-center {

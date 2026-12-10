@@ -4,11 +4,14 @@
 import DarkBtn from './DarkBtn';
 import ProfileSelector from './ProfileSelect.jsx';
 import './Header.css';
+import { NavLink } from 'react-router-dom';
 
 function Header({ profileId, setProfileId }) {
     return (
         <header className="site-header">
-            <p className="brand">✦ LUMEN <span>ateliers & découvertes</span></p>
+            <NavLink to="/">
+                <p className="brand">✦ LUMEN <span>ateliers & découvertes</span></p>
+            </NavLink>
             <ProfileSelector profileId={profileId} setProfileId={setProfileId} />
             <DarkBtn />
         </header>
