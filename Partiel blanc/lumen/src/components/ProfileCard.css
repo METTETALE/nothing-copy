@@ -1,0 +1,11 @@
+.profile-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 9999px;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 1rem;
+    margin-left: 2.5rem;
+}

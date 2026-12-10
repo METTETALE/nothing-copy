@@ -1,0 +1,27 @@
+.workshop-card {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+    border: 1px solid #e5e7eb;
+    padding: 20px;
+    margin: 0;
+    border-radius: 14px;
+    background: var(--secondary-color);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.workshop-card:hover {
+    transform: translateY(-4px);
+    border-color: #cbd5e1;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+}
+
+.workshop-card>img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}

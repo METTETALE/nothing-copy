@@ -1,0 +1,99 @@
+/* CHARTE LUMEN — base fournie, à adapter et compléter */
+
+:root.dark {
+    --primary-color: #f7f5ef;
+    --secondary-color: #162c35;
+}
+
+:root {
+    --primary-color: #162c35;
+    --secondary-color: #f7f5ef;
+}
+
+:root {
+    font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+    color: var(--primary-color);
+    background: var(--secondary-color);
+    font-synthesis: none;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    line-height: 1.55;
+}
+
+.site-header {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 1rem max(1.25rem, calc((100vw - 1100px)/2));
+}
+
+.brand {
+    font-size: 1.45rem;
+    font-weight: 850;
+    letter-spacing: .04em;
+    margin: 0;
+}
+
+.brand span {
+    display: block;
+    font-size: .73rem;
+    font-weight: 400;
+    letter-spacing: .08em;
+    color: #e7d3a2;
+    text-transform: uppercase;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: clamp(1.25rem, 3vw, 3rem);
+}
+
+.eyebrow {
+    color: #78602f;
+    font-size: .8rem;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    font-weight: 750;
+}
+
+h1 {
+    line-height: 1.15;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.hint {
+    color: #5b686e;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button,
+select {
+    cursor: pointer;
+}
+
+a {
+    color: #245d64;
+}
+
+.text-center {
+    text-align: center;
+}
+
+:focus-visible {
+    outline: 3px solid #d87d29;
+    outline-offset: 3px;
+}
+
+/* À compléter : navigation, grille de cartes, responsive et états de chargement/erreur. */
